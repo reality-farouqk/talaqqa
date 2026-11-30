@@ -1,0 +1,65 @@
+# Found by the discovery engine (score 68/100). Every video was confirmed public and embeddable on 2026-11-30.
+title: "Purification of the soul"
+summary: "A 15-lesson series by Al Sidr International."
+track: islam
+subject: tazkiyah
+level: beginner
+language: en
+status: draft
+verified_at: 2026-11-30
+source:
+  name: "Al Sidr International"
+  url: "https://www.youtube.com/channel/UCCKJRatd2aUJ97OfvZ0JIJw"
+  playlist_url: "https://www.youtube.com/playlist?list=PL6mObA6YMGfOosGZxvYau-apv0GI7Hikp"
+modules:
+  - slug: part-1
+    title: "Lessons 1–10"
+    lessons:
+      - slug: "part-1-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 1 تزكية النفس         Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "MqpI9TO_glc"
+      - slug: "part-2-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 2 تزكية النفس         Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "61Axf6lj2kM"
+      - slug: "tazkiyah-an-nafs-purification-of-the-soul"
+        title: "تزكية النفس         Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "m6h4Y-JQxMo"
+      - slug: "part-4-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 4     تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "Ukw_cBYxkMw"
+      - slug: "part-7-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 7   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "uD7gQLohGWo"
+      - slug: "part-8-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 8   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "ULlZPeOJvqE"
+      - slug: "part-10-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 10   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "uGQkupEbrac"
+      - slug: "part-9-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 9   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "ZD3pGxH3BTE"
+      - slug: "part-11-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 11   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "GH2mCEqbYCU"
+      - slug: "part-12-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 12   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "H713OMKA-iM"
+  - slug: part-2
+    title: "Lessons 11–15"
+    lessons:
+      - slug: "part-13-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 13   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "0eq2z9ozJtg"
+      - slug: "part-14-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 14   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "BHJ7R9hBY5c"
+      - slug: "part-15-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 15   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "YKAbYk0I-Ds"
+      - slug: "part-16-tazkiyah-an-nafs-purification-of-the-soul"
+        title: "Part 16   تزكية النفس   Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "iHP21h0bgwA"
+      - slug: "tazkiyah-an-nafs-purification-of-the-soul-15"
+        title: "تزكية النفس                                       Tazkiyah An Nafs-Purification of the Soul"
+        youtube_id: "dWPrl8XObOU"
