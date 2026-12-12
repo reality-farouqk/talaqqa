@@ -1,0 +1,41 @@
+# Found by the discovery engine (score 68/100). Every video was confirmed public and embeddable on 2026-12-07.
+title: "Tafsir Surah Al-Baqarah (Sheikh Amen Dali)"
+summary: "A 8-lesson series by AlAnsaar."
+track: islam
+subject: quran
+level: advanced
+language: en
+status: draft
+verified_at: 2026-12-07
+source:
+  name: "AlAnsaar"
+  url: "https://www.youtube.com/channel/UCQmdEDaKdWmiOuuW49ZGJaw"
+  playlist_url: "https://www.youtube.com/playlist?list=PLCr7XwjZ7ECdGKlVaHDvnv3bFroXwqc-s"
+modules:
+  - slug: part-1
+    title: "Lessons"
+    lessons:
+      - slug: "tafsir-kompakt-teil-2-sure-al-baqarah"
+        title: "Tafsir Kompakt Teil 2: Sure al-Baqarah"
+        youtube_id: "HUXWqlRDV3o"
+      - slug: "tafsir-kompakt-teil-3-sure-al-baqarah-ab-ayah-25"
+        title: "Tafsir Kompakt Teil 3: Sure al-Baqarah ab Ayah 25"
+        youtube_id: "RDBBugWdW90"
+      - slug: "tafsir-kompakt-teil-4-sure-al-baqarah-ab-ayah-37"
+        title: "Tafsir Kompakt Teil 4: Sure al-Baqarah ab Ayah 37"
+        youtube_id: "vYiiZiFZRxM"
+      - slug: "tafsir-kompakt-teil-5-sure-al-baqarah-ayah-61"
+        title: "Tafsir Kompakt Teil 5: Sure al-Baqarah Ayah 61"
+        youtube_id: "_ZaeBGAM_Rw"
+      - slug: "tafsir-kompakt-teil-6-al-baqarah-ayah-75"
+        title: "Tafsir Kompakt Teil 6: Al-Baqarah Ayah 75"
+        youtube_id: "7Etla6q85DA"
+      - slug: "tafsir-kompakt-teil-7-al-baqarah-ayah-89"
+        title: "Tafsir Kompakt Teil 7: Al-Baqarah Ayah 89"
+        youtube_id: "nxWzW4nER3E"
+      - slug: "tafsir-kompakt-teil-8-al-baqarah-ayah-102"
+        title: "Tafsir Kompakt Teil 8: Al-Baqarah Ayah 102"
+        youtube_id: "BR1UDofnAHk"
+      - slug: "tafsir-kompakt-teil-9-al-baqarah-ayah-117"
+        title: "Tafsir Kompakt Teil 9: Al-Baqarah Ayah 117"
+        youtube_id: "VoGTN8CLZq8"

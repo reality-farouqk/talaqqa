@@ -1,0 +1,44 @@
+# Found by the discovery engine (score 77/100). Every video was confirmed public and embeddable on 2026-12-07.
+title: "Seerah series of prophet Muhammad (PBUH)"
+summary: "A 9-lesson series by SN Barakah ."
+track: islam
+subject: seerah
+level: beginner
+language: en
+status: draft
+verified_at: 2026-12-07
+source:
+  name: "SN Barakah "
+  url: "https://www.youtube.com/channel/UCUgecbxN_AsD4bEpx794A7g"
+  playlist_url: "https://www.youtube.com/playlist?list=PLa245nBsKEA8"
+modules:
+  - slug: part-1
+    title: "Lessons"
+    lessons:
+      - slug: "seerah-of-our-beloved-prophet-mohammad-s-a-w-introduction"
+        title: "SEERAH OF OUR BELOVED PROPHET MOHAMMAD[S.A.W] INTRODUCTION"
+        youtube_id: "k8rE9jqorhI"
+      - slug: "seerah-series-lecture-2"
+        title: "SEERAH SERIES || LECTURE 2"
+        youtube_id: "Yy9I6q8jHmc"
+      - slug: "seerah-series-lecture-3"
+        title: "Seerah Series || Lecture 3"
+        youtube_id: "OkbqjYgz5vM"
+      - slug: "seerah-series-lecture-4"
+        title: "Seerah Series || Lecture 4"
+        youtube_id: "FslUfnzOwyg"
+      - slug: "seerah-series-lecture-5"
+        title: "Seerah Series || Lecture 5"
+        youtube_id: "iV9iAJEyfVw"
+      - slug: "seerah-series-of-prophet-muhammad-pbuh-lecture-06-the-family"
+        title: "Seerah series of Prophet Muhammad (PBUH) | Lecture 06 | The Family and Birth of Prophet Muhammad ﷺ "
+        youtube_id: "aH0qynZXwSM"
+      - slug: "seerat-series-prophet-muhammad-pbuh-lecture-07-adulthood-mar"
+        title: "Seerat Series Prophet Muhammad (PBUH) | Lecture 07 | Adulthood, Marriage & Family Life of Prophet "
+        youtube_id: "i0JJHx55Gl4"
+      - slug: "seerah-series-umrah-special-session-lecture-08-how-to-perfor"
+        title: "Seerah Series Umrah special session | lecture 08 | How to perform Umrah I Step by step guide"
+        youtube_id: "e4eqlwGb4sg"
+      - slug: "seerat-series-prophet-muhammad-pbuh-lecture-09"
+        title: "Seerat Series Prophet Muhammad (PBUH) | Lecture 09"
+        youtube_id: "VxFi3YbrMzY"
