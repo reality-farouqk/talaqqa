@@ -1,0 +1,41 @@
+# Found by the discovery engine (score 69/100). Every video was confirmed public and embeddable on 2026-12-21.
+title: "The Signs of the End of Times by Shaykh Yasir Qadhi + The Madhi (in order)"
+summary: "A 8-lesson series by Abd."
+track: islam
+subject: seerah
+level: intermediate
+language: en
+status: draft
+verified_at: 2026-12-21
+source:
+  name: "Abd"
+  url: "https://www.youtube.com/channel/UClPwu-6twmBZ1e7nLiLJNDw"
+  playlist_url: "https://www.youtube.com/playlist?list=PLymMWZ6QtQGKwhgQ4NSW_lnUZ7OwIRT6b"
+modules:
+  - slug: part-1
+    title: "Lessons"
+    lessons:
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-1-introd"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 1 - Introduction and the Early Fitnas"
+        youtube_id: "G9A5yPhE2Jo"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-2-minor"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 2  - Minor signs"
+        youtube_id: "CwvxGrSDr9o"
+      - slug: "the-mahdi-explained-shaykh-dr-yasir-qadhi"
+        title: "The Mahdi: Explained | Shaykh Dr. Yasir Qadhi"
+        youtube_id: "A6NQLSBlLDc"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-3-dajjal"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 3 - Dajjal the False Messiah"
+        youtube_id: "g-vQCb5kVXw"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-4"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 4"
+        youtube_id: "7QyUBf_cw0U"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-5-warfar"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 5 - Warfare"
+        youtube_id: "8DB51Iyj_bc"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-7-the-er"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 7 | The Era of Peace"
+        youtube_id: "DD6Wul6k2Y0"
+      - slug: "shaykh-yasir-qadhi-the-signs-of-the-end-of-times-pt-8-the-fi"
+        title: "Shaykh Yasir Qadhi | The Signs of the End of Times, pt 8 | The Final Signs"
+        youtube_id: "bHFmwgs_vrA"
