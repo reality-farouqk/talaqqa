@@ -1,0 +1,44 @@
+# Found by the discovery engine (score 76/100). Every video was confirmed public and embeddable on 2026-12-28.
+title: "Tazkiyah Series With Shaykh Moath"
+summary: "A series of Islamic lectures featuring Shaykh Moath Al Shanti on tazkiyah (purification of the soul), developing character, and ..."
+track: islam
+subject: tazkiyah
+level: beginner
+language: en
+status: draft
+verified_at: 2026-12-28
+source:
+  name: "Abdurrahman Mnasri"
+  url: "https://www.youtube.com/channel/UC8aaazWTCbZy9yLgM7O6jCw"
+  playlist_url: "https://www.youtube.com/playlist?list=PLimq-alUVyjmq93Imgm3IAQVLiBHJWwas"
+modules:
+  - slug: part-1
+    title: "Lessons"
+    lessons:
+      - slug: "tazkiyah-part-1-shaykh-moath-alshanti-when-your-own-body-tes"
+        title: "Tazkiyah Part 1 | Shaykh Moath Alshanti – When Your Own Body Testifies on the Day of Judgment"
+        youtube_id: "YQ0quVn9JXU"
+      - slug: "tazkiyah-part-2-shaykh-moath-alshanti-different-type-of-nets"
+        title: "Tazkiyah Part 2 | Shaykh Moath Alshanti – Different Type Of Nets and Sinners"
+        youtube_id: "DUfTWTkIf0c"
+      - slug: "tazkiyah-part-3-shaykh-moath-alshanti-the-source-of-your-sin"
+        title: "Tazkiyah Part 3 | Shaykh Moath Alshanti – The Source of your Sin"
+        youtube_id: "2oLkk1kbUGU"
+      - slug: "the-three-illnesses-of-the-heart-shaykh-moath-alshanti-tazki"
+        title: "The Three Illnesses of The Heart | Shaykh Moath Alshanti – Tazkiyah Part 4"
+        youtube_id: "Jgcslfkt3JI"
+      - slug: "arrogance-and-how-it-impacts-your-heart-shaykh-hassan-natour"
+        title: "Arrogance And How It Impacts Your Heart | Shaykh Hassan Natour – Tazkiyah Part 5"
+        youtube_id: "TNU2B0qeH2I"
+      - slug: "are-you-obsessed-with-money-sr-shereen-salama-tazkiyah-part"
+        title: "Are You Obsessed With Money? | Sr. Shereen Salama – Tazkiyah Part 6"
+        youtube_id: "op1uLIk4L7I"
+      - slug: "one-of-the-worst-illnesses-for-the-heart-imam-hisham-qaisi-t"
+        title: "One of The Worst Illnesses For The Heart | Imam Hisham Qaisi – Tazkiyah Part 7"
+        youtube_id: "8-mOFGPIwxQ"
+      - slug: "we-don-t-have-the-control-hassan-natour"
+        title: "We Don't Have The Control | Hassan Natour"
+        youtube_id: "7ClOU8-iGPc"
+      - slug: "what-does-tawakkul-actually-mean-hassan-natour"
+        title: "What Does Tawakkul Actually Mean | Hassan Natour"
+        youtube_id: "9XRY4psnYGs"
